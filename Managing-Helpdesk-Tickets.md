@@ -22,7 +22,7 @@ All other team members should be removed from the ticket assignment once it is a
 
 All members of the Digital Libraries group in Footprints are part of the runner rotation. Each week, one person in the rotation will run tickets from Monday to Friday. The current runner is responsible for tickets that were created after EOD the previous Friday.
 
-The current runner should explicitly hand off responsibility to the next runner by EOD on Friday. The new runner should acknowledge this.
+The rotation order is listed in the #ticket-runners Slack channel topic (see [Communication](#Communication)). The current runner should explicitly hand off responsibility to the next runner by EOD on Friday. The new runner should acknowledge this.
 
 ## Covering Rotations
 
@@ -34,4 +34,4 @@ It is the responsibility of the current runner to notify the next runner that th
 
 ## Communication
 
-Discussions about responsibilities, where to start when triaging a ticket, or covering rotations should happen in the #ticket-runners Slack channel. All rotation members should join this channel. The channel topic should indicate who the current runner is and should be updated at the end of each week.
+Discussions about responsibilities, where to start when triaging a ticket, or covering rotations should happen in the #ticket-runners Slack channel. All rotation members should join this channel. The channel topic should indicate who the current runner is and should be updated at the end of each week. It should also list the current rotation order.
