@@ -1,2 +1,2 @@
 * **Helpdesk / Footprints Tickets**
-  * [Managing Incoming Helpdesk Tickets](Managing-Helpdesk-Tickets)
+  * [Managing Incoming Helpdesk Tickets](Managing-Incoming-Helpdesk-Tickets)
