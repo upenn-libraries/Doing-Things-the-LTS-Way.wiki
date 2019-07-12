@@ -34,4 +34,4 @@ It is the responsibility of the current runner to notify the next runner that th
 
 ## Communication
 
-Discussions about how to triage tickets or covering rotations should happen in the #tickets Slack channel. All rotation members should join this channel.
+Discussions about responsibilities, where to start when triaging a ticket, or covering rotations should happen in the #ticket-runners Slack channel. All rotation members should join this channel. The channel topic should indicate who the current runner is and should be updated at the end of each week.
