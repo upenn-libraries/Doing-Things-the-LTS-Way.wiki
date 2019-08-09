@@ -2,7 +2,7 @@
 
 ## The Runner
 
-"The runner" is the one person responsible for initially responding to or triaging all incoming [Footprints](https://helpdesk.library.upenn.edu/) tickets from the Library Helpdesk. The role of the runner will rotate among Digital Libraries team members each week.
+"The runner" is the one person responsible for initially responding to or triaging all incoming [Footprints](https://helpdesk.library.upenn.edu/) tickets for the Digital Libraries team from the Library Helpdesk. The role of the runner will rotate among Digital Libraries team members each week.
 
 The runner role exists to remove any ambiguity on who is responsible for initially responding to tickets. The goal of this role is to improve ticket response times, reduce stress and uncertainty for other team members, and improve knowledge about who is equipped to respond to different kinds of tickets.
 
