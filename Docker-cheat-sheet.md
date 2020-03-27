@@ -188,9 +188,3 @@ docker exec $(docker ps -qf "name=$SERVICE_NAME" | head -n1) $COMMAND
 ```
 
 Note: `| head -n1` is specifically required for services running as more than one container, but will work for services with a scale of one container as well.
-
----
-
-## License
-
-This code is available as open source under the terms of the [Apache 2.0 License](https://opensource.org/licenses/Apache-2.0).
